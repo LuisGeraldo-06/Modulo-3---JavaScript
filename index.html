@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi panel de tareas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <main class="panel">
+
+        <!-- Encabezado -->
+        <header class="panel-header">
+            <h1>Panel de actividades</h1>
+            <a href="#" class="new-task">Tareas · Nueva</a>
+        </header>
+
+        <!-- Lista de tareas -->
+        <section class="tasks">
+
+            <ul class="task-list" id="lista-tareas">
+
+                <li class="task-card" tabindex="0">
+                    <span class="priority high">alta</span>
+                    <h2>Comprar<br>café</h2>
+                </li>
+
+                <li class="task-card" tabindex="0">
+                    <span class="priority medium">media</span>
+                    <h2>Preparar<br>informe</h2>
+                </li>
+
+                <li class="task-card" tabindex="0">
+                    <span class="priority low">baja</span>
+                    <h2>Leer</h2>
+                </li>
+
+                <li class="task-card" tabindex="0">
+                    <span class="priority low">alta</span>
+                    <h2>Llamar al banco</h2>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <br>
+
+        <div>
+            <button id="crear-tarea">Crear tarea</button>
+        </div>
+
+    </main>
+
+    <script src="js/app2.js"></script>
+
+</body>
+</html>

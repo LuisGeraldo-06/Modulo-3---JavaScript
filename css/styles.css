@@ -1,0 +1,153 @@
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+    --primary-color: #FBFDD8;
+    --secondary-color: #071B2B;
+    --background-color: #B9E4E8;
+    --card-background-color: #5BC0BE;
+    --card-border-color: #d5d6dc;
+    --card-shadow-color: rgba(0, 0, 0, 0.05);
+
+    --priority-high: #EA2F14;
+    --priority-medium: #EDDA5E;
+    --priority-low: #124D1C;
+
+    --principal: #8EA8C3;
+    --boton-texto: #194350;
+    --boton-hover: #F47321;
+}
+
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: var(--background-color);
+    font-family: Arial, sans-serif;
+    color: var(--secondary-color);
+}
+
+.panel {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.new-task {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* =========================
+   LISTA DE TAREAS
+========================= */
+
+.tasks {
+    width: 100%;
+}
+
+.task-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.task-card {
+    background-color: var(--card-background-color);
+    border: 1px solid var(--card-border-color);
+    border-radius: 10px;
+    padding: 20px;
+
+    box-shadow: 0 3px 8px var(--card-shadow-color);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-card h2 {
+    margin: 0;
+}
+
+/* =========================
+   PRIORIDADES
+========================= */
+
+.priority {
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: white;
+}
+
+.high {
+    background-color: var(--priority-high);
+}
+
+.medium {
+    background-color: #A18A00;
+}
+
+.low {
+    background-color: var(--priority-low);
+}
+
+/* =========================
+   BOTÓN
+========================= */
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--principal);
+    color: var(--boton-texto);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--boton-hover);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 500px) {
+
+    .task-list {
+        grid-template-columns: 1fr;
+    }
+
+}
